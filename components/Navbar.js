@@ -19,13 +19,13 @@ export default function Navbar() {
       <Link href="/" className="flex items-center space-x-2">
         <Image
           src="/logo.png" // place logo in /public folder
-          alt="AgriGrid Logo"
+          alt="Syed & Syeda Integrated Farming Logo"
           width={40}
           height={40}
           className="rounded-full"
         />
         <span className="text-2xl font-bold tracking-wide text-green-800 hover:text-green-600 transition-colors">
-          AgriGrid
+          Syed & Syeda Integrated Farming
         </span>
       </Link>
 

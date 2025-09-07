@@ -1,4 +1,4 @@
-import { Lightbulb, Leaf, Users, Globe, Zap, Utensils } from "lucide-react";
+import { Lightbulb, Leaf, Users, Globe, Zap, Utensils, Instagram } from "lucide-react";
 
 export default function About() {
   const highlights = [
@@ -39,7 +39,7 @@ export default function About() {
       {/* Heading */}
       <div className="text-center mb-12">
         <h2 className="text-4xl md:text-5xl font-extrabold text-green-800 tracking-tight">
-          About AgriGrid
+          About Syed & Syeda Integrated Farming
         </h2>
         <p className="mt-4 text-lg md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
           We are reimagining agriculture through{" "}
@@ -72,16 +72,91 @@ export default function About() {
         ))}
       </div>
 
-      {/* Closing */}
-      <div className="mt-16 text-center">
-        <p className="text-lg md:text-xl text-gray-700 max-w-3xl mx-auto leading-relaxed">
-          At <span className="font-bold text-green-700">AgriGrid</span>, we are
-          not just building farms — we are building{" "}
-          <span className="font-semibold text-green-800">resilient communities</span> 
-          and a{" "}
-          <span className="font-semibold text-green-800">sustainable future</span> 
-          for people and the planet.
+      {/* Business Info Section */}
+      <div className="mt-20 max-w-4xl mx-auto text-center">
+        <h3 className="text-3xl font-extrabold text-green-800 mb-6">
+          Our Business
+        </h3>
+        <p className="text-lg text-gray-700 leading-relaxed mb-4">
+          Our business is focused on building a sustainable, technology-driven
+          integrated farming model that empowers individuals and communities to
+          become self-sufficient and economically independent.
         </p>
+        <p className="text-lg text-gray-700 leading-relaxed mb-4">
+          We aim to revolutionize agriculture in small villages by leveraging AI,
+          drones, and solar energy to improve efficiency, reduce waste, and
+          promote environmentally friendly practices.
+        </p>
+        <p className="text-lg text-gray-700 leading-relaxed mb-4">
+          Our zero-waste approach ensures that byproducts from one function are
+          reused in another—creating a closed-loop system that supports livestock
+          such as goats, chickens, fish, and ducks.
+        </p>
+        <p className="text-lg text-gray-700 leading-relaxed mb-4">
+          We are also developing a farm-to-table catering and takeaway business
+          to generate more employment and maximize the value of our farm produce
+          for healthy living.
+        </p>
+        <p className="text-lg text-gray-700 leading-relaxed">
+          As we grow, we are actively working to expand our network of investors
+          and partners, explore innovative solutions, and offer integrated
+          farming as a service — helping others replicate our model to build a
+          more resilient and sustainable agricultural ecosystem.
+        </p>
+      </div>
+
+      {/* Founder Section */}
+      <div className="mt-20 max-w-4xl mx-auto text-center">
+        <h3 className="text-3xl font-extrabold text-green-800 mb-6">
+          Meet the Founder
+        </h3>
+        <div className="flex flex-col items-center md:flex-row md:items-center md:justify-center gap-8">
+          {/* Founder Image */}
+          <img
+            src="/founder-pic.jpg" // place your picture in public folder as founder.jpg
+            alt="Founder"
+            className="w-40 h-40 rounded-full shadow-lg object-cover border-4 border-green-200"
+          />
+
+          {/* Founder Info */}
+          <div className="text-center md:text-left">
+            <h4 className="text-2xl font-bold text-green-800">
+              Syed Mustafa Jibran
+            </h4>
+            <p className="text-gray-600 mt-2">
+              Founder & Visionary behind Syed & Syeda Integrated Farming
+            </p>
+            <p className="mt-3 text-gray-700">
+              📧{" "}
+              <a
+                href="mailto:syedmustafajibran@hotmail.com"
+                className="text-green-700 hover:underline"
+              >
+                syedmustafajibran@hotmail.com
+              </a>
+            </p>
+            <p className="text-gray-700">
+              📱{" "}
+              <a
+                href="tel:+15512639323"
+                className="text-green-700 hover:underline"
+              >
+                +15512639323
+              </a>
+            </p>
+            <p className="text-gray-700 mt-3 flex items-center justify-center md:justify-start gap-2">
+              <Instagram className="w-5 h-5 text-pink-600" />
+              <a
+                href="https://www.instagram.com/mu4as_a?igsh=NTdpazBienV5eWs1&utm_source=qr"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-green-700 hover:underline"
+              >
+                Follow on Instagram
+              </a>
+            </p>
+          </div>
+        </div>
       </div>
     </div>
   );

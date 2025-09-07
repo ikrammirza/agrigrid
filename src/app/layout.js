@@ -3,7 +3,7 @@ import Navbar from "/components/Navbar";
 import Footer from "/components/Footer";
 
 export const metadata = {
-  title: "AgriGrid | Sustainable Farming",
+  title: "Syed & Syeda Integrated Farming",
   description: "Empowering Sustainable Agriculture Through Innovation",
   icons: {
     icon: "/logo.png",   // default favicon
